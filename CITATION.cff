@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+type: dataset
+title: "Growth and bleaching of coral fragments in seagrass and bare habitats at Shimoni, Kenya: data and R code"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Mohamed
+    given-names: "Ahmed H."
+    affiliation: "Edinburgh Napier University"
+  - family-names: Diele
+    given-names: Karen
+  - family-names: Fusi
+    given-names: Marco
+  - family-names: Huxham
+    given-names: Mark

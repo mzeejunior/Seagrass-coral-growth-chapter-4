@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/37051463/README.md)
-# Seagrass-coral-growth-chapter-4# Growth and bleaching of coral fragments in seagrass and bare habitats at Shimoni, Kenya
+# Growth and bleaching of coral fragments in seagrass and bare habitats at Shimoni, Kenya
 
 R code, data and results for an experiment that compared the growth of *Acropora muricata* (previously *A. formosa*) fragments in a seagrass meadow and an adjacent bare area at Shimoni, Kenya.
 
