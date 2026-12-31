@@ -48,7 +48,7 @@ Code: MIT License. Data, tables and figures: CC BY 4.0.
 
 ## How to cite
 
-> Mohamed, A. H., Diele, K., Fusi, M., Huxham, M. 2026. Growth and bleaching of coral fragments in seagrass and bare habitats at Shimoni, Kenya: data and R code. Zenodo. DOI to be added
+> Mohamed, A. H., Diele, K., Fusi, M., Huxham, M. 2026. Growth and bleaching of coral fragments in seagrass and bare habitats at Shimoni, Kenya: data and R code. Zenodo.https://doi.org/10.5281/zenodo.25833316
 
 ## Contact
 
